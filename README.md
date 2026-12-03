@@ -55,7 +55,7 @@ The SEO Content Specialist JobPosting structured data was also tested using Goog
 - Job listings and organization details are demonstration content.
 - Netlify is the active deployment host.
 - GitHub is used for source-code management and deployment integration.
-- Final functional and technical QA checks are documented separately in the project handover.
+- The final deployment QA checklist is included in this README.md.
 
 ## Project Purpose
 
