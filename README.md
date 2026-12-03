@@ -60,3 +60,38 @@ The SEO Content Specialist JobPosting structured data was also tested using Goog
 ## Project Purpose
 
 The purpose of this project is to demonstrate practical skills in technical SEO, job board optimization, structured data, deployment, performance testing, and SEO handover documentation.
+Final Deployment QA Checklist
+
+QA Date: 3 December 2026
+Live Website: https://talenthub-careers-seo.netlify.app/
+Hosting Platform: Netlify
+
+Website Functionality
+
+- [x] Homepage opens successfully
+- [x] All Jobs page opens successfully
+- [x] All 5 category pages open successfully
+- [x] Category filters apply correctly
+- [x] All 15 job detail pages open successfully
+- [x] Internal navigation links checked
+
+Technical SEO
+
+- [x] Canonical URLs aligned with the Netlify domain
+- [x] Sitemap URLs aligned with the Netlify domain
+- [x] robots.txt sitemap reference updated
+- [x] Sitemap submitted successfully in Google Search Console
+- [x] 26 URLs discovered in Google Search Console
+- [x] JobPosting structured data validated: 1 valid item
+
+Lighthouse / PageSpeed QA
+
+- [x] Performance: 100
+- [x] Accessibility: 100
+- [x] Best Practices: 100
+- [x] SEO: 100
+- [x] Mobile and desktop results checked
+
+Final Status
+
+Final deployment QA completed for the TalentHub SEO practice project. The live Netlify website, technical SEO configuration, structured data and Lighthouse results have been checked.
