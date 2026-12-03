@@ -5,7 +5,7 @@ A separate practice website created for the TalentHub Recruiters SEO internship.
 Deploy
 
 1. Hosting platform: GitHub Pages.
-2. Live website: https://bushrayousafwork-spec.github.io/
+2. Live website: https://talenthub-careers-seo.netlify.app/
 3. The repository root is published through GitHub Pages.
 
 Included
