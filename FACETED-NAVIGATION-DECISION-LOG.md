@@ -144,15 +144,15 @@ All 40 filtered URLs correctly canonicalise to their respective clean parent cat
 
 The five clean category pages remain the preferred indexable versions.
 
-### Hosting Migration Note — 3 December 2026
+### Hosting Migration Note — 5 December 2026
 
 The original faceted-navigation implementation and verification were completed during the GitHub Pages development phase on 19 November 2026.
 
-The project was subsequently migrated to Netlify for the final deployment and QA phase.
+The project was subsequently migrated to Vercel for the final deployment and QA phase.
 
 The canonicalisation strategy remains unchanged. However, canonical URLs must now use the Netlify live domain:
 
-https://talenthub-careers-seo.netlify.app/
+https://bushrayousafwork-specgithubio.vercel.app/
 
 A post-migration crawl is required to reconfirm that all filtered URLs still canonicalise to their corresponding clean Netlify category URLs.
 
