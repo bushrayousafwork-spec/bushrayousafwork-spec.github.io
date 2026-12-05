@@ -3,7 +3,7 @@ Faceted Navigation — Architecture Decision Log
 Project: TalentHub Careers
 Decision ID: ADR-01
 Date: 19 November 2026
-Decision Status: Implemented and Verified
+Decision Status: Implemented; original verification completed on 19 November 2026. Post-migration verification pending.
 
 1. Problem and Context
 
@@ -119,7 +119,7 @@ Canonicalisation better matches the current website architecture because filtere
 
 The objective is to retain the clean category pages as preferred indexable URLs while preserving user-facing filter functionality.
 
-6. Implementation and Verification
+**6. Implementation and Verification**
 
 The selected approach was implemented and checked using Screaming Frog and page-source inspection.
 
@@ -144,18 +144,26 @@ All 40 filtered URLs correctly canonicalise to their respective clean parent cat
 
 The five clean category pages remain the preferred indexable versions.
 
-### Hosting Migration Note — 5 December 2026
+Hosting Migration Note — 5 December 2026
 
-The original faceted-navigation implementation and verification were completed during the GitHub Pages development phase on 19 November 2026.
+The original faceted-navigation implementation and Screaming Frog verification were completed during the development phase on 19 November 2026.
 
 The project was subsequently migrated to Vercel for the final deployment and QA phase.
 
-The canonicalisation strategy remains unchanged. However, canonical URLs must now use the Netlify live domain:
+**Current live host:** Vercel
 
 https://bushrayousafwork-specgithubio.vercel.app/
 
-A post-migration crawl is required to reconfirm that all filtered URLs still canonicalise to their corresponding clean Netlify category URLs.
+The canonicalisation strategy remains unchanged. All absolute canonical URLs now use the Vercel domain.
 
+The XML sitemap and the sitemap reference in robots.txt also use the Vercel domain.
+
+The original Screaming Frog results remain historical pre-migration evidence. They must not be presented as a post-migration crawl.
+
+A new Screaming Frog crawl is required to reconfirm the 40 filtered canonical targets on the Vercel deployment.
+
+**Historical crawl date:** 19 November 2026
+Post-migration verification: Pending a new Screaming Frog crawl.
 7. Final Decision and Review Conditions
 
 Final Decision: Canonicalisation of parameter-based filtered URLs.
