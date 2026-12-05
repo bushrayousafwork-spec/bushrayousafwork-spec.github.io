@@ -54,7 +54,7 @@ Expected canonical:
 
 "https://bushrayousafwork-specgithubio.vercel.app/categories/technology/"
 
-The canonical tag is included directly in the static HTML "<head>" of each category page, not injected by JavaScript.
+The canonical tag is included directly in the static HTML <head> of each category page, not injected by JavaScript.
 
 Canonical Targets
 
@@ -125,43 +125,28 @@ After migration, verify:
 
 A post-migration Screaming Frog crawl should be used to confirm these results.
 
-5. Redirect Test Pages, Noindex and Vercel Configuration
+5. Redirect Test Pages and Vercel Configuration
 
-Two test pages were created to demonstrate an intended redirect chain:
+The project includes two redirect test pages:
 
-"/old-job/" → 301 → "/temporary-job/" → 301 → "/jobs/seo-executive/"
+"/old-job/" → intended 301 → "/temporary-job/" → intended 301 → "/jobs/seo-executive/"
 
-The intended redirect rules are documented in the repository's "_redirects" configuration.
+The original redirect configuration was prepared during the Netlify/GitHub Pages development phase. The project is now hosted on Vercel, which requires its own redirect configuration.
 
-The project was initially hosted on GitHub Pages, which does not natively process Vercel-style "_redirects" rules. Therefore, the intended redirect chain was not active during the GitHub Pages phase.
+Both test pages use "noindex, follow" directives and are excluded from the XML sitemap.
 
-The project has since migrated to Vercel.
+The presence of these directives does not create HTTP redirects.
 
-However, the presence of redirect rules or configuration files alone does not prove that the redirects are active.
+Until Vercel-specific redirect rules are configured and actual HTTP 301 responses are verified, the redirect chain must be documented as planned rather than completed.
 
-Current Test-Page Protection
+Verification requirements:
 
-Both redirect test pages currently use "noindex, follow" directives and are excluded from the XML sitemap.
+- Confirm "/old-job/" returns an actual HTTP 301 to "/temporary-job/".
+- Confirm "/temporary-job/" returns an actual HTTP 301 to "/jobs/seo-executive/".
+- Confirm the final destination returns a successful response.
+- Check for redirect loops and unnecessary hops.
 
-The noindex directives have been verified in their live HTML source.
-
-These directives prevent the test pages from being intended as indexable search landing pages when search engines respect the directives. They do not create HTTP 301 redirects.
-
-Redirect Verification Requirement
-
-Before treating the intended redirect chain as implemented:
-
-1. Configure the redirect rules on Vercel.
-2. Deploy the updated configuration.
-3. Test "/old-job/" and confirm an actual HTTP 301 response to "/temporary-job/".
-4. Test "/temporary-job/" and confirm an actual HTTP 301 response to "/jobs/seo-executive/".
-5. Confirm the final destination returns the expected successful response.
-6. Confirm that the redirect chain does not create loops or unnecessary hops.
-
-Until the actual HTTP 301 responses have been verified, retain the noindex directives on both test pages and document the redirect chain as planned rather than completed.
-
-Once real redirects are verified, review whether the noindex directives are still needed on the redirecting URLs. Do not remove them merely because the hosting platform supports redirects.
-
+Retain the noindex directives until the redirect implementation and its indexing implications have been reviewed.
 6. Maintenance and Ownership
 
 The SEO implementer and practice-site maintainer is responsible for:
