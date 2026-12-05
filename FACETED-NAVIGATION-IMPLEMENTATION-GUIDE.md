@@ -52,7 +52,7 @@ Example filtered URL:
 
 Expected canonical:
 
-"https://talenthub-careers-seo.netlify.app/categories/technology/"
+"https://bushrayousafwork-specgithubio.vercel.app/categories/technology/"
 
 The canonical tag is included directly in the static HTML "<head>" of each category page, not injected by JavaScript.
 
@@ -68,11 +68,11 @@ Verification
 
 Open a filtered category URL, for example:
 
-"https://talenthub-careers-seo.netlify.app/categories/technology/?location=Remote"
+"https://bushrayousafwork-specgithubio.vercel.app/categories/technology/?location=Remote"
 
 View the page source and confirm that its canonical tag points to:
 
-"https://talenthub-careers-seo.netlify.app/categories/technology/"
+"https://bushrayousafwork-specgithubio.vercel.app/categories/technology/"
 
 Important: Filter combinations must never receive their own canonical URLs. All filtered versions of a category point to that category's single clean URL.
 
@@ -99,33 +99,33 @@ All 40 filtered URLs were canonicalized to their respective clean category URLs.
 
 Original crawl date: 20 November 2026.
 
-These figures document the original implementation verification. A new post-migration crawl is required to reconfirm the canonical targets on the Netlify deployment.
+These figures document the original implementation verification. A new post-migration crawl is required to reconfirm the canonical targets on the Vercel deployment.
 
 4. Hosting Migration and Canonical Verification
 
 The original implementation was developed and verified while the project was hosted on GitHub Pages.
 
-During the final deployment phase, the website was migrated to Netlify.
+During the final deployment phase, the website was migrated to Vercel.
 
-Current live host: Netlify
+Current live host: Vercel
 
-"https://talenthub-careers-seo.netlify.app/"
+"https://bushrayousafwork-specgithubio.vercel.app/"
 
-The canonicalisation strategy has not changed. However, all absolute canonical URLs must now use the Netlify domain.
+The canonicalisation strategy has not changed. However, all absolute canonical URLs must now use the Vercel domain.
 
-The XML sitemap and the sitemap reference in "robots.txt" must also use the Netlify domain.
+The XML sitemap and the sitemap reference in "robots.txt" must also use the Vercel domain.
 
 After migration, verify:
 
-1. Clean category pages have self-referencing Netlify canonical URLs.
-2. Filtered category URLs canonicalize to their corresponding clean Netlify category URLs.
+1. Clean category pages have self-referencing Vercel canonical URLs.
+2. Filtered category URLs canonicalize to their corresponding clean Vercel category URLs.
 3. Filtered URLs remain excluded from the XML sitemap.
-4. The live sitemap contains the intended Netlify URLs.
-5. The live robots.txt references the Netlify sitemap.
+4. The live sitemap contains the intended Vercel URLs.
+5. The live robots.txt references the Vercel sitemap.
 
 A post-migration Screaming Frog crawl should be used to confirm these results.
 
-5. Redirect Test Pages, Noindex and Netlify Configuration
+5. Redirect Test Pages, Noindex and Vercel Configuration
 
 Two test pages were created to demonstrate an intended redirect chain:
 
@@ -133,9 +133,9 @@ Two test pages were created to demonstrate an intended redirect chain:
 
 The intended redirect rules are documented in the repository's "_redirects" configuration.
 
-The project was initially hosted on GitHub Pages, which does not natively process Netlify-style "_redirects" rules or "netlify.toml". Therefore, the intended redirect chain was not active during the GitHub Pages phase.
+The project was initially hosted on GitHub Pages, which does not natively process Vercel-style "_redirects" rules. Therefore, the intended redirect chain was not active during the GitHub Pages phase.
 
-The project has since migrated to Netlify, which supports server-side redirects through "_redirects" or supported redirect configuration in "netlify.toml".
+The project has since migrated to Vercel.
 
 However, the presence of redirect rules or configuration files alone does not prove that the redirects are active.
 
@@ -151,7 +151,7 @@ Redirect Verification Requirement
 
 Before treating the intended redirect chain as implemented:
 
-1. Configure the redirect rules on Netlify.
+1. Configure the redirect rules on Vercel.
 2. Deploy the updated configuration.
 3. Test "/old-job/" and confirm an actual HTTP 301 response to "/temporary-job/".
 4. Test "/temporary-job/" and confirm an actual HTTP 301 response to "/jobs/seo-executive/".
@@ -187,4 +187,4 @@ The implementation retains user-facing filtering while directing search engines 
 
 The original Screaming Frog crawl verified 40 filtered canonical targets with zero incorrect targets.
 
-The website is now hosted on Netlify. Post-migration canonical and redirect verification must be completed before the final implementation status is reported as fully verified.
+The website is now hosted on Vercel. Post-migration canonical and redirect verification must be completed before the final implementation status is reported as fully verified.
