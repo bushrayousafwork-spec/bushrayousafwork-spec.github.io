@@ -9,9 +9,9 @@ This is a practice website, not a live production website for a real client.
 ## Live Website
 
 **Production-style practice deployment:**  
-https://talenthub-careers-seo.netlify.app/
+https://bushrayousafwork-specgithubio.vercel.app/
 
-**Hosting Platform:** Netlify  
+**Hosting Platform:** Vercel  
 **Deployment Method:** Continuous deployment through the connected GitHub repository  
 **Source Repository:**  
 https://github.com/bushrayousafwork-spec/bushrayousafwork-spec.github.io
@@ -20,14 +20,14 @@ https://github.com/bushrayousafwork-spec/bushrayousafwork-spec.github.io
 
 The project was initially hosted on GitHub Pages during development because of temporary Netlify deployment limitations.
 
-For the final deployment and QA phase, the website was migrated to Netlify. Netlify is now the active live hosting platform and deploys updates from the connected GitHub repository.
+For the final deployment and QA phase, the website was migrated to Vercel. Vercel is now the active live hosting platform and deploys updates from the connected GitHub repository.
 
 GitHub Pages is no longer the active live host for this TalentHub deployment.
 
 ## Technical SEO
 
-- Updated canonical URLs to the Netlify live domain.
-- Updated XML sitemap URLs to the Netlify domain.
+- Updated canonical URLs to the Vercel live domain.
+- Updated XML sitemap URLs to the Vercel domain.
 - Updated the sitemap reference in robots.txt.
 - Reviewed page titles and meta descriptions.
 - Implemented JobPosting structured data on job detail pages.
@@ -36,10 +36,10 @@ GitHub Pages is no longer the active live host for this TalentHub deployment.
 ## Sitemap and Robots
 
 **XML Sitemap:**  
-https://talenthub-careers-seo.netlify.app/sitemap.xml
+https://bushrayousafwork-specgithubio.vercel.app/sitemap.xml
 
 **Robots.txt:**  
-https://talenthub-careers-seo.netlify.app/robots.txt
+https://bushrayousafwork-specgithubio.vercel.app/robots.txt
 
 ## Final QA and Performance
 
@@ -53,7 +53,7 @@ The SEO Content Specialist JobPosting structured data was also tested using Goog
 
 - This is a fictional practice job board.
 - Job listings and organization details are demonstration content.
-- Netlify is the active deployment host.
+- Vercel is the active deployment host.
 - GitHub is used for source-code management and deployment integration.
 - The final deployment QA checklist is included in this README.md.
 
@@ -62,9 +62,9 @@ The SEO Content Specialist JobPosting structured data was also tested using Goog
 The purpose of this project is to demonstrate practical skills in technical SEO, job board optimization, structured data, deployment, performance testing, and SEO handover documentation.
 Final Deployment QA Checklist
 
-QA Date: 3 December 2026
-Live Website: https://talenthub-careers-seo.netlify.app/
-Hosting Platform: Netlify
+QA Date: 5 December 2026
+Live Website: https://bushrayousafwork-specgithubio.vercel.app/
+Hosting Platform: Vercel
 
 Website Functionality
 
@@ -77,8 +77,8 @@ Website Functionality
 
 Technical SEO
 
-- [x] Canonical URLs aligned with the Netlify domain
-- [x] Sitemap URLs aligned with the Netlify domain
+- [x] Canonical URLs aligned with the Vercel domain
+- [x] Sitemap URLs aligned with the Vercel domain
 - [x] robots.txt sitemap reference updated
 - [x] Sitemap submitted successfully in Google Search Console
 - [x] 26 URLs discovered in Google Search Console
@@ -94,4 +94,4 @@ Lighthouse / PageSpeed QA
 
 Final Status
 
-Final deployment QA completed for the TalentHub SEO practice project. The live Netlify website, technical SEO configuration, structured data and Lighthouse results have been checked.
+Final deployment QA completed for the TalentHub SEO practice project. The live Vercel website, technical SEO configuration, structured data and Lighthouse results have been checked.
