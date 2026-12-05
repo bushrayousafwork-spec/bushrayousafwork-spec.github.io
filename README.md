@@ -92,6 +92,7 @@ The SEO Content Specialist JobPosting structured data was tested using Google's 
 - [x] Sitemap submitted successfully in Google Search Console
 - [x] 26 pages discovered in Google Search Console
 - [x] JobPosting structured data validated: 1 valid item
+- [x] Fixed the broken internal link on the About page by updating the outdated "/jobs/seo-specialist-old/" URL to the live job page. Verified after redeployment.
 
 **Lighthouse / PageSpeed QA**
 
